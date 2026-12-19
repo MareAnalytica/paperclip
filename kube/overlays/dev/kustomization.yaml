@@ -201,3 +201,10 @@ patches:
       - op: replace
         path: /spec/ingress/0/from/0/namespaceSelector/matchLabels/kubernetes.io~1metadata.name
         value: paperclip-dev
+
+# Temporary dev pause. Remove this block to restore the original replica counts.
+replicas:
+  - name: paperclip
+    count: 0
+  - name: paperclip-db
+    count: 0
